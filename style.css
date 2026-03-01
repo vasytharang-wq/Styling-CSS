@@ -1,0 +1,13 @@
+* {
+   color: yellow;
+   background-color: blueviolet;
+   font-family: arial;
+}
+
+.group1 {
+    font-style: italic;
+}
+
+#demo{
+    background-color: green;
+}
